@@ -1,0 +1,989 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page Container for Footer Management */
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: #504f51;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: #444;
+    font-size: 1rem;
+}
+
+.page-container {
+    flex: 1 0 auto;
+    padding: 40px 20px 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* Profile Section */
+.profile-wrapper {
+    display: flex;
+    gap: 27px;
+    width: 100%;
+    margin: 0 auto 50px auto;
+}
+
+.profile-picture-container {
+    width: 300px;
+    height: 300px;
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 29.01px;
+    flex-shrink: 0;
+}
+
+.profile-picture-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.profile-details-container {
+    flex: 1;
+    background-color: #FFFFFF;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 29.01px;
+    min-height: 300px;
+}
+
+.profile-details-container h1 {
+    color: #333;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.profile-details-container p {
+    color: #666;
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* Skills Section */
+.skills-wrapper {
+    display: flex;
+    gap: 39px;
+    width: 100%;
+    margin: 0 auto 30px auto;
+}
+
+/* Proficiency Container */
+.proficiency-container {
+    flex: 1;
+    background-color: #FFFFFF;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 29.01px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.proficiency-container h2 {
+    color: #333;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.proficiency-categories {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.proficiency-category {
+    flex: 1;
+    text-align: center;
+}
+
+.proficiency-category h3 {
+    color: #555;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+}
+
+/* Skills List Styles */
+.skills-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    flex: 1;
+    justify-content: space-around;
+}
+
+.skill-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.skill-name {
+    font-weight: 600;
+    width: 120px;
+    color: #333;
+}
+
+.skill-bar {
+    height: 10px;
+    background: #f0f0f0;
+    border-radius: 6px;
+    position: relative;
+    width: 70%;
+}
+
+.skill-bar::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: var(--level);
+    border-radius: 6px;
+    background: #4da089;
+}
+
+/* Skills Card Styles */
+.skills-container {
+    display: flex;
+    background-color: #FFFFFF;
+    padding: 30px;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 29.01px;
+    min-height: 429px;
+    flex: 1;
+}
+
+.skills-container h2 {
+    color: #333;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 20px;
+    flex: 1;
+    align-content: flex-start;
+}
+
+.pill {
+    background: #beb9b7;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-weight: 600;
+    color: #0f1720;
+    font-size: 14px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pill:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Projects Section */
+.projects-section {
+    background-color: #FFFFFF;
+    border-radius: 29px;
+    padding: 40px;
+    margin: 40px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: #FFFFFF;
+    border-radius: 22px;
+    padding: 25px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    border: 1px solid #f0f0f0;
+}
+
+.project-card h3 {
+    font-size: 1rem;
+    color: #333;
+    font-weight: 600;
+}
+
+.project-card h4 {
+    font-size: 0.9rem;
+    margin-top: 10px;
+    color: #444;
+    font-weight: 600;
+}
+
+.project-card p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: #555;
+}
+
+/* Specific styling for the first project card */
+.project-entry-1 .project-card {
+    background-color: #4da089;
+    color: white;
+    border: 1px solid #4da089;
+}
+
+.project-entry-1 .project-card h3,
+.project-entry-1 .project-card h4,
+.project-entry-1 .project-card p {
+    color: white;
+}
+
+/* Experience Section */
+.experience-section {
+    background-color: #FFFFFF;
+    border-radius: 29px;
+    padding: 40px;
+    margin: 40px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.resume-container {
+    background-color: transparent;
+    width: 100%;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.experience-section h1 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.job-entry {
+    display: flex;
+    margin-bottom: 20px;
+    background-color: #F7FAFC;
+    padding: 20px;
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.job-entry:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.job-entry:last-child {
+    margin-bottom: 0;
+}
+
+/* Specific styling for the top "Most Recent" entry */
+.most-recent-job {
+    background-color: #4da089;
+    color: white;
+    position: relative;
+}
+
+.most-recent-job .job-dates,
+.most-recent-job h2,
+.most-recent-job p,
+.most-recent-job li {
+    color: white;
+}
+
+.job-header {
+    flex: 0 0 220px;
+    padding-right: 20px;
+}
+
+.job-dates {
+    font-size: 14px;
+    font-weight: bold;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.job-title-company h2 {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 0 5px 0;
+    color: #333;
+}
+
+.job-title-company p {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+}
+
+.job-details {
+    flex-grow: 1;
+    position: relative;
+}
+
+.job-details ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 0;
+}
+
+.job-details li {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #333;
+    line-height: 1.4;
+}
+
+.badge {
+    position: absolute;
+    top: -12px;
+    right: 0;
+    background-color: #f26522;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Specific styling for the first education card */
+.education-entry-1 .education-card {
+    background-color: #4da089;
+    color: white;
+}
+
+.education-entry-1 .education-date,
+.education-entry-1 .institution,
+.education-entry-1 .qualification,
+.education-entry-1 .education-bullets li {
+    color: white;
+}
+
+/* Education and Tools Side by Side Layout */
+.education-tools-wrapper {
+    display: flex;
+    gap: 30px;
+    margin: 40px 0;
+    align-items: flex-start;
+}
+
+.education-section {
+    background-color: #FFFFFF;
+    border-radius: 29px;
+    padding: 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 994.69px;
+    height: 847.06px;
+    flex-shrink: 0;
+}
+
+.tools-section {
+    background-color: #FFFFFF;
+    border-radius: 29px;
+    padding: 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 300.1px;
+    height: 874.06px;
+    flex-shrink: 0;
+}
+
+.education-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 100%;
+    overflow-y: auto;
+}
+
+.education-card {
+    background: #f8f9fa;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.05);
+    border: 1px solid #e9ecef;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.education-date {
+    font-weight: 500;
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.education-main {
+    margin-bottom: 15px;
+}
+
+.institution {
+    font-weight: 700;
+    font-size: 16px;
+    color: #000;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.qualification {
+    font-weight: 400;
+    font-size: 14px;
+    color: #666;
+    display: block;
+}
+
+.education-bullets {
+    margin: 0;
+    padding-left: 16px;
+}
+
+.education-bullets li {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+/*tools container */
+.tools-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    height: 100%;
+}
+
+.card-container {
+    position: relative;
+    background-color: #cbced1;
+    padding: 45px 20px 20px;
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    width: 184px;
+}
+
+/* Specific card heights */
+.card-container:first-child {
+    height: 273px; /* Languages card */
+}
+
+.card-container:nth-child(2) {
+    height: 190px; /* Design card */
+}
+
+.card-container:nth-child(3) {
+    height: 198.45px; /* Tools card */
+}
+
+.card-container:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.category-title {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #000;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: lowercase;
+}
+
+.card-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    justify-items: center;
+    height: calc(100% - 25px);
+    align-content: start;
+}
+
+.icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 70px;
+    height: 70px;
+    padding: 8px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.icon-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.icon-item img {
+    max-width: 40px;
+    height: auto;
+}
+
+.icon-item span {
+    position: absolute;
+    bottom: 3px;
+    right: 3px;
+    background-color: white;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-size: 9px;
+    font-weight: bold;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: #f26522;
+    padding: 30px;
+    border-radius: 29px;
+    text-align: center;
+    color: white;
+    margin: 40px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.chat-box {
+    background-color: transparent;
+    padding: 20px;
+    margin-bottom: 25px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+}
+
+.chat-box:hover {
+    transform: scale(1.02);
+}
+
+.contact-info {
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.contact-info span,
+.contact-info a {
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+    color: #f8f9fa;
+}
+
+/* Footer */
+.page-footer {
+    background-color: #FFFFFF;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 29.01px;
+    margin-top: 40px;
+}
+
+.page-footer p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Mobile (600px and below) */
+@media (max-width: 600px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .skills-wrapper {
+        flex-direction: column;
+    }
+    
+    .proficiency-container,
+    .skills-container {
+        min-height: auto;
+    }
+    
+    .page-container {
+        padding: 20px 15px 15px;
+    }
+    
+    .education-card {
+        padding: 18px;
+        border-radius: 12px;
+    }
+    
+    .tools-container {
+        gap: 20px;
+    }
+    
+    .job-entry {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .job-header {
+        flex: none;
+        padding-right: 0;
+        border-right: none;
+        border-bottom: 1px solid #e9ecef;
+        padding-bottom: 15px;
+    }
+    
+    .most-recent-job .job-header {
+        border-bottom-color: rgba(255,255,255,0.3);
+    }
+    
+    .badge {
+        position: static;
+        display: inline-block;
+        margin-top: 10px;
+    }
+    
+    .education-tools-wrapper {
+        flex-direction: column;
+    }
+    
+    .education-section,
+    .tools-section {
+        width: 100%;
+        height: auto;
+    }
+    
+    .profile-wrapper {
+        gap: 15px;
+    }
+    
+    .profile-picture-container {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .profile-details-container {
+        padding: 25px;
+    }
+    
+    .profile-details-container h1 {
+        font-size: 1.6rem;
+    }
+    
+    .profile-details-container p {
+        font-size: 0.9rem;
+    }
+    
+    .section-title {
+        font-size: 1.6rem;
+    }
+    
+    .skills-container h2,
+    .proficiency-container h2 {
+        font-size: 1.5rem;
+    }
+    
+    .skills {
+        gap: 10px;
+    }
+    
+    .pill {
+        padding: 8px 12px;
+        font-size: 0.8rem;
+    }
+    
+    .education-section,
+    .projects-section,
+    .tools-section,
+    .experience-section {
+        padding: 30px 25px;
+    }
+    
+    .tools-section {
+        padding: 30px 20px;
+    }
+    
+    .card-container {
+        padding: 40px 15px 15px;
+    }
+    
+    .card-content {
+        gap: 12px;
+    }
+    
+    .icon-item {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .icon-item img {
+        max-width: 45px;
+    }
+    
+    .job-title-company h2 {
+        font-size: 16px;
+    }
+    
+    .job-dates,
+    .job-title-company p,
+    .job-details li {
+        font-size: 13px;
+    }
+    
+    .contact-info {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .contact-info span:not(:last-child)::after,
+    .contact-info a:not(:last-child)::after {
+        content: "|";
+        margin-left: 8px;
+    }
+    
+    .contact-section {
+        padding: 25px 20px;
+    }
+    
+    .chat-box {
+        font-size: 1.1rem;
+        padding: 15px;
+    }
+    
+    .contact-info {
+        font-size: 14px;
+        gap: 6px;
+    }
+}
+
+/* Small Mobile (480px and below) */
+@media (max-width: 480px) {
+    .page-container {
+        padding: 15px 10px 10px;
+    }
+    
+    .profile-details-container,
+    .proficiency-container,
+    .skills-container,
+    .education-section,
+    .projects-section,
+    .tools-section,
+    .experience-section,
+    .contact-section {
+        padding: 20px;
+        border-radius: 20px;
+    }
+    
+    .profile-wrapper {
+        gap: 12px;
+    }
+    
+    .profile-picture-container {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .profile-details-container h1 {
+        font-size: 1.4rem;
+    }
+    
+    .profile-details-container p {
+        font-size: 0.85rem;
+    }
+    
+    .section-title {
+        font-size: 1.4rem;
+        margin-bottom: 20px;
+    }
+    
+    .project-card {
+        padding: 20px;
+    }
+    
+    .project-card h3 {
+        font-size: 0.95rem;
+    }
+    
+    .project-card h4 {
+        font-size: 0.85rem;
+    }
+    
+    .project-card p {
+        font-size: 0.8rem;
+    }
+    
+    .education-card {
+        padding: 15px;
+    }
+    
+    .education-date,
+    .institution,
+    .qualification,
+    .education-bullets li {
+        font-size: 0.9rem;
+    }
+    
+    .tools-section {
+        padding: 20px 15px;
+    }
+    
+    .card-container {
+        padding: 35px 12px 12px;
+        border-radius: 12px;
+    }
+    
+    .category-title {
+        font-size: 11px;
+        padding: 4px 12px;
+    }
+    
+    .card-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    
+    .icon-item {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .icon-item img {
+        max-width: 40px;
+    }
+    
+    .icon-item span {
+        font-size: 9px;
+        bottom: 3px;
+        right: 3px;
+    }
+    
+    .job-entry {
+        padding: 12px;
+        border-radius: 10px;
+    }
+    
+    .job-header {
+        padding-bottom: 12px;
+    }
+    
+    .chat-box {
+        font-size: 1rem;
+        padding: 12px;
+    }
+    
+    .contact-info {
+        font-size: 13px;
+    }
+    
+    .page-footer {
+        padding: 20px;
+        border-radius: 20px;
+    }
+}
+
+/* Very Small Mobile (360px and below) */
+@media (max-width: 360px) {
+    .profile-picture-container {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .skills {
+        justify-content: center;
+    }
+    
+    .pill {
+        font-size: 0.75rem;
+        padding: 6px 10px;
+    }
+    
+    .education-bullets {
+        padding-left: 12px;
+    }
+    
+    .education-card {
+        padding: 12px;
+    }
+    
+    .card-content {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .icon-item {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .icon-item img {
+        max-width: 50px;
+    }
+    
+    .job-title-company h2 {
+        font-size: 15px;
+    }
+    
+    .contact-info {
+        font-size: 12px;
+    }
+}
